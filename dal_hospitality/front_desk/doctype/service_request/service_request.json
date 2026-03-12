@@ -1,0 +1,131 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Service Request",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "SRQ-.YYYY.-.#####",
+   "default": "SRQ-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property"
+  },
+  {
+   "fieldname": "source",
+   "label": "Source",
+   "fieldtype": "Select",
+   "options": "Front Desk\nPhone\nApp\nHousekeeping\nRestaurant",
+   "reqd": 1
+  },
+  {
+   "fieldname": "guest_stay",
+   "label": "Guest Stay",
+   "fieldtype": "Link",
+   "options": "Guest Stay"
+  },
+  {
+   "fieldname": "folio",
+   "label": "Folio",
+   "fieldtype": "Link",
+   "options": "Guest Folio"
+  },
+  {
+   "fieldname": "room",
+   "label": "Room",
+   "fieldtype": "Link",
+   "options": "Room"
+  },
+  {
+   "fieldname": "request_type",
+   "label": "Request Type",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "chargeable",
+   "label": "Chargeable",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "linked_item",
+   "label": "Linked Item",
+   "fieldtype": "Link",
+   "options": "Item"
+  },
+  {
+   "fieldname": "charge_item",
+   "label": "Charge Item",
+   "fieldtype": "Link",
+   "options": "Item"
+  },
+  {
+   "fieldname": "charge_amount",
+   "label": "Charge Amount",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "assigned_department",
+   "label": "Assigned Department",
+   "fieldtype": "Link",
+   "options": "Department"
+  },
+  {
+   "fieldname": "assigned_to",
+   "label": "Assigned To",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "sla_due",
+   "label": "SLA Due",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Logged\nAssigned\nIn Progress\nCompleted\nVerified\nBilled\nClosed",
+   "default": "Logged"
+  },
+  {
+   "fieldname": "completion_notes",
+   "label": "Completion Notes",
+   "fieldtype": "Long Text"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "source"
+}

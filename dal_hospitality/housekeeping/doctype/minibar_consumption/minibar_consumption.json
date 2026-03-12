@@ -1,0 +1,110 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Housekeeping",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Minibar Consumption",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "MBR-.YYYY.-.#####",
+   "default": "MBR-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property"
+  },
+  {
+   "fieldname": "guest_stay",
+   "label": "Guest Stay",
+   "fieldtype": "Link",
+   "options": "Guest Stay",
+   "reqd": 1
+  },
+  {
+   "fieldname": "room",
+   "label": "Room",
+   "fieldtype": "Link",
+   "options": "Room",
+   "reqd": 1
+  },
+  {
+   "fieldname": "folio",
+   "label": "Folio",
+   "fieldtype": "Link",
+   "options": "Guest Folio"
+  },
+  {
+   "fieldname": "consumption_datetime",
+   "label": "Consumption Datetime",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "item_rows_json",
+   "label": "Item Rows JSON",
+   "fieldtype": "Code"
+  },
+  {
+   "fieldname": "checked_by",
+   "label": "Checked By",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "posted_to_folio",
+   "label": "Posted To Folio",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "posting_reference",
+   "label": "Posting Reference",
+   "fieldtype": "Link",
+   "options": "Room Service Order Link",
+   "read_only": 1
+  },
+  {
+   "fieldname": "checkout_hold_flag",
+   "label": "Checkout Hold Flag",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nVerified\nPosted\nDisputed\nClosed",
+   "default": "Draft"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "guest_stay"
+}

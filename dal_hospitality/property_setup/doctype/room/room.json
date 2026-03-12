@@ -1,0 +1,126 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Property Setup",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Room",
+ "fields": [
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "reqd": 1
+  },
+  {
+   "fieldname": "structure_block",
+   "label": "Building Floor Wing",
+   "fieldtype": "Link",
+   "options": "Building Floor Wing"
+  },
+  {
+   "fieldname": "room_number",
+   "label": "Room Number",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "room_name",
+   "label": "Room Name",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "room_type",
+   "label": "Room Type",
+   "fieldtype": "Link",
+   "options": "Room Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status_sellable",
+   "label": "Sellable Status",
+   "fieldtype": "Select",
+   "options": "Sellable\nBlocked\nOut of Order\nOut of Service",
+   "default": "Sellable"
+  },
+  {
+   "fieldname": "physical_status",
+   "label": "Physical Status",
+   "fieldtype": "Select",
+   "options": "Vacant\nReserved\nOccupied\nDue Out",
+   "default": "Vacant"
+  },
+  {
+   "fieldname": "housekeeping_status",
+   "label": "Housekeeping Status",
+   "fieldtype": "Select",
+   "options": "Dirty\nCleaned\nInspected\nDND",
+   "default": "Dirty"
+  },
+  {
+   "fieldname": "maintenance_status",
+   "label": "Maintenance Status",
+   "fieldtype": "Select",
+   "options": "Normal\nMinor Issue\nUnder Repair\nAwaiting Parts",
+   "default": "Normal"
+  },
+  {
+   "fieldname": "default_warehouse",
+   "label": "Default Warehouse",
+   "fieldtype": "Link",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "view_type",
+   "label": "View Type",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "smoking_flag",
+   "label": "Smoking Room",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "connected_room",
+   "label": "Connected Room",
+   "fieldtype": "Link",
+   "options": "Room"
+  },
+  {
+   "fieldname": "extra_bed_allowed",
+   "label": "Extra Bed Allowed",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Small Text"
+  }
+ ],
+ "istable": 0,
+ "autoname": "field:room_number",
+ "title_field": "property"
+}

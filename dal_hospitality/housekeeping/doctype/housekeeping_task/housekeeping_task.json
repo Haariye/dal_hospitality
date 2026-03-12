@@ -1,0 +1,123 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Housekeeping",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Housekeeping Task",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "HKT-.YYYY.-.#####",
+   "default": "HKT-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "reqd": 1
+  },
+  {
+   "fieldname": "room",
+   "label": "Room",
+   "fieldtype": "Link",
+   "options": "Room",
+   "reqd": 1
+  },
+  {
+   "fieldname": "task_type",
+   "label": "Task Type",
+   "fieldtype": "Select",
+   "options": "Departure Clean\nStayover Clean\nDeep Clean\nInspection\nTurndown",
+   "reqd": 1
+  },
+  {
+   "fieldname": "priority",
+   "label": "Priority",
+   "fieldtype": "Select",
+   "options": "Low\nMedium\nHigh\nUrgent",
+   "default": "Medium"
+  },
+  {
+   "fieldname": "assigned_to",
+   "label": "Assigned To",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "due_time",
+   "label": "Due Time",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Open\nAssigned\nIn Progress\nCleaned\nInspected\nReopened\nClosed",
+   "default": "Open"
+  },
+  {
+   "fieldname": "checklist_template",
+   "label": "Checklist Template",
+   "fieldtype": "Link",
+   "options": "Room Cleaning Checklist"
+  },
+  {
+   "fieldname": "start_time",
+   "label": "Start Time",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "end_time",
+   "label": "End Time",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "inspection_required",
+   "label": "Inspection Required",
+   "fieldtype": "Check",
+   "default": "1"
+  },
+  {
+   "fieldname": "inspector",
+   "label": "Inspector",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "linked_stay",
+   "label": "Linked Stay",
+   "fieldtype": "Link",
+   "options": "Guest Stay"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "property"
+}

@@ -1,0 +1,187 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Reservation",
+ "fields": [
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "booking_source",
+   "label": "Booking Source",
+   "fieldtype": "Select",
+   "options": "Direct\nWalk In\nCorporate\nTravel Agent\nOTA\nManual Import",
+   "reqd": 1
+  },
+  {
+   "fieldname": "source_reference",
+   "label": "Source Reference",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "customer",
+   "label": "Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "contact",
+   "label": "Contact",
+   "fieldtype": "Link",
+   "options": "Contact"
+  },
+  {
+   "fieldname": "arrival_date",
+   "label": "Arrival Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "departure_date",
+   "label": "Departure Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "nights",
+   "label": "Nights",
+   "fieldtype": "Int",
+   "read_only": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Inquiry\nQuoted\nTentative\nConfirmed\nGuaranteed\nWaitlisted\nChecked In\nIn House\nChecked Out\nNo Show\nCancelled",
+   "default": "Inquiry"
+  },
+  {
+   "fieldname": "market_segment",
+   "label": "Market Segment",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "reservation_type",
+   "label": "Reservation Type",
+   "fieldtype": "Select",
+   "options": "Individual\nGroup\nCorporate\nTravel Agent\nWalk In",
+   "default": "Individual"
+  },
+  {
+   "fieldname": "guarantee_type",
+   "label": "Guarantee Type",
+   "fieldtype": "Select",
+   "options": "None\nDeposit\nCorporate Guarantee\nCredit Card Guarantee"
+  },
+  {
+   "fieldname": "deposit_required",
+   "label": "Deposit Required",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "deposit_due_date",
+   "label": "Deposit Due Date",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "deposit_received",
+   "label": "Deposit Received",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "corporate_account",
+   "label": "Corporate Account",
+   "fieldtype": "Link",
+   "options": "Corporate Account"
+  },
+  {
+   "fieldname": "travel_agent_contract",
+   "label": "Travel Agent Contract",
+   "fieldtype": "Link",
+   "options": "Travel Agent Contract"
+  },
+  {
+   "fieldname": "loyalty_account",
+   "label": "Loyalty Account",
+   "fieldtype": "Link",
+   "options": "Loyalty Account"
+  },
+  {
+   "fieldname": "primary_room_type",
+   "label": "Primary Room Type",
+   "fieldtype": "Link",
+   "options": "Room Type",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_estimated_amount",
+   "label": "Total Estimated Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cancellation_policy_snapshot",
+   "label": "Cancellation Policy Snapshot",
+   "fieldtype": "Long Text"
+  },
+  {
+   "fieldname": "notes",
+   "label": "Notes",
+   "fieldtype": "Long Text"
+  },
+  {
+   "fieldname": "room_details",
+   "label": "Room Details",
+   "fieldtype": "Table",
+   "options": "Reservation Room Detail",
+   "reqd": 1
+  }
+ ],
+ "istable": 0,
+ "autoname": "format:RES-{property}-.YYYY.-.#####",
+ "title_field": "property"
+}

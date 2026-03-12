@@ -1,0 +1,12 @@
+{
+  "label": "Maintenance / Engineering",
+  "module": "Housekeeping",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Engineering Control\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Maintenance Ticket\", \"link_to\": \"Maintenance Ticket\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Preventive Maintenance Plan\", \"link_to\": \"Preventive Maintenance Plan\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Room Status Board\", \"link_to\": \"Room Status Board\", \"type\": \"Report\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Follow-up\", \"links\": [{\"label\": \"Duty Log\", \"link_to\": \"Duty Log\", \"type\": \"DocType\"}, {\"label\": \"Housekeeping Task\", \"link_to\": \"Housekeeping Task\", \"type\": \"DocType\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Maintenance / Engineering",
+  "title": "Maintenance / Engineering",
+  "for_user": "",
+  "parent_page": ""
+}

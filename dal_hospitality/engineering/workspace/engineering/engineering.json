@@ -1,0 +1,12 @@
+{
+  "label": "Engineering",
+  "module": "Engineering",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Engineering\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Maintenance Ticket\", \"link_to\": \"Maintenance Ticket\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Preventive Maintenance Plan\", \"link_to\": \"Preventive Maintenance Plan\", \"type\": \"DocType\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Rooms\", \"links\": [{\"label\": \"Room\", \"link_to\": \"Room\", \"type\": \"DocType\"}, {\"label\": \"Room Status Board\", \"link_to\": \"Room Status Board\", \"type\": \"Report\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Engineering",
+  "title": "Engineering",
+  "for_user": "",
+  "parent_page": ""
+}

@@ -1,0 +1,97 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Revenue Management",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Package Offer",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "PKG-.YYYY.-.#####",
+   "default": "PKG-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property"
+  },
+  {
+   "fieldname": "offer_name",
+   "label": "Offer Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "code",
+   "label": "Code",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "valid_from",
+   "label": "Valid From",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "valid_to",
+   "label": "Valid To",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "applicable_room_types_json",
+   "label": "Applicable Room Types JSON",
+   "fieldtype": "Code"
+  },
+  {
+   "fieldname": "included_services_json",
+   "label": "Included Services JSON",
+   "fieldtype": "Code"
+  },
+  {
+   "fieldname": "promo_code",
+   "label": "Promo Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "discount_method",
+   "label": "Discount Method",
+   "fieldtype": "Select",
+   "options": "Flat\nPercentage\nPackage Price"
+  },
+  {
+   "fieldname": "package_price",
+   "label": "Package Price",
+   "fieldtype": "Currency"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "property"
+}

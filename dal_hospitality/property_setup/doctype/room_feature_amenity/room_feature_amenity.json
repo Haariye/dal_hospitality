@@ -1,0 +1,63 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Property Setup",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Room Feature Amenity",
+ "fields": [
+  {
+   "fieldname": "feature_name",
+   "label": "Feature Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "code",
+   "label": "Code",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "chargeable",
+   "label": "Chargeable",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "linked_item",
+   "label": "Linked Item",
+   "fieldtype": "Link",
+   "options": "Item"
+  },
+  {
+   "fieldname": "category",
+   "label": "Category",
+   "fieldtype": "Data"
+  }
+ ],
+ "istable": 0,
+ "autoname": "field:feature_name",
+ "title_field": "feature_name"
+}

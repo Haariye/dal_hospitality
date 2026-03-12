@@ -1,0 +1,12 @@
+{
+  "label": "Housekeeping",
+  "module": "Housekeeping",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Housekeeping\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Housekeeping Task\", \"link_to\": \"Housekeeping Task\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Laundry Ticket\", \"link_to\": \"Laundry Ticket\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Minibar Consumption\", \"link_to\": \"Minibar Consumption\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Lost and Found\", \"link_to\": \"Lost and Found\", \"type\": \"DocType\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Quality\", \"links\": [{\"label\": \"Room Cleaning Checklists\", \"link_to\": \"Room Cleaning Checklist\", \"type\": \"DocType\"}, {\"label\": \"Room Status Board\", \"link_to\": \"Room Status Board\", \"type\": \"Report\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Housekeeping",
+  "title": "Housekeeping",
+  "for_user": "",
+  "parent_page": ""
+}

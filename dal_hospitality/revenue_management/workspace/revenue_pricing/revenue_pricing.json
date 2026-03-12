@@ -1,0 +1,12 @@
+{
+  "label": "Revenue / Pricing",
+  "module": "Revenue Management",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Revenue and Pricing\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Rate Plan\", \"link_to\": \"Rate Plan\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Seasonal Rate\", \"link_to\": \"Seasonal Rate\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Package Offer\", \"link_to\": \"Package Offer\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Overbooking Control\", \"link_to\": \"Overbooking Control\", \"type\": \"DocType\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Contracts\", \"links\": [{\"label\": \"Corporate Account\", \"link_to\": \"Corporate Account\", \"type\": \"DocType\"}, {\"label\": \"Travel Agent Contract\", \"link_to\": \"Travel Agent Contract\", \"type\": \"DocType\"}, {\"label\": \"Loyalty Account\", \"link_to\": \"Loyalty Account\", \"type\": \"DocType\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Revenue / Pricing",
+  "title": "Revenue / Pricing",
+  "for_user": "",
+  "parent_page": ""
+}

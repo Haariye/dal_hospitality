@@ -1,0 +1,12 @@
+{
+  "label": "Banquets / Events",
+  "module": "Banquets",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Banquets and Events\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Banquet Booking\", \"link_to\": \"Banquet Booking\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Banquet Package\", \"link_to\": \"Banquet Package\", \"type\": \"DocType\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Commercial\", \"links\": [{\"label\": \"Project\", \"link_to\": \"Project\", \"type\": \"DocType\"}, {\"label\": \"Customer\", \"link_to\": \"Customer\", \"type\": \"DocType\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Banquets / Events",
+  "title": "Banquets / Events",
+  "for_user": "",
+  "parent_page": ""
+}

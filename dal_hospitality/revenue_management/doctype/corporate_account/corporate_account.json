@@ -1,0 +1,90 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Revenue Management",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Corporate Account",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "COR-.YYYY.-.#####",
+   "default": "COR-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer",
+   "label": "Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "credit_limit",
+   "label": "Credit Limit",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "payment_terms",
+   "label": "Payment Terms",
+   "fieldtype": "Link",
+   "options": "Payment Terms Template"
+  },
+  {
+   "fieldname": "negotiated_rate_plan",
+   "label": "Negotiated Rate Plan",
+   "fieldtype": "Link",
+   "options": "Rate Plan"
+  },
+  {
+   "fieldname": "billing_cycle",
+   "label": "Billing Cycle",
+   "fieldtype": "Select",
+   "options": "Per Stay\nWeekly\nMonthly"
+  },
+  {
+   "fieldname": "tax_exemption",
+   "label": "Tax Exemption",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "approval_matrix",
+   "label": "Approval Matrix",
+   "fieldtype": "Long Text"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nCredit Review\nApproved\nRejected\nActive",
+   "default": "Draft"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "customer"
+}

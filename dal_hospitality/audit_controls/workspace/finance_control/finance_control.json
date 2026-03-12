@@ -1,0 +1,12 @@
+{
+  "label": "Finance / Audit Controls",
+  "module": "Audit Controls",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Finance and Control\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Guest Folio\", \"link_to\": \"Guest Folio\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Refund Request\", \"link_to\": \"Refund Request\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Night Audit Run\", \"link_to\": \"Night Audit Run\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Night Audit Summary\", \"link_to\": \"Night Audit Summary\", \"type\": \"Report\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Receivables\", \"links\": [{\"label\": \"Folio Outstanding Report\", \"link_to\": \"Folio Outstanding Report\", \"type\": \"Report\"}, {\"label\": \"Payment Entry\", \"link_to\": \"Payment Entry\", \"type\": \"DocType\"}, {\"label\": \"Sales Invoice\", \"link_to\": \"Sales Invoice\", \"type\": \"DocType\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Finance / Audit Controls",
+  "title": "Finance / Audit Controls",
+  "for_user": "",
+  "parent_page": ""
+}

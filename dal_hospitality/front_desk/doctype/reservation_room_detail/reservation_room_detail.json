@@ -1,0 +1,88 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Reservation Room Detail",
+ "fields": [
+  {
+   "fieldname": "room_type",
+   "label": "Room Type",
+   "fieldtype": "Link",
+   "options": "Room Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "assigned_room",
+   "label": "Assigned Room",
+   "fieldtype": "Link",
+   "options": "Room"
+  },
+  {
+   "fieldname": "adults",
+   "label": "Adults",
+   "fieldtype": "Int",
+   "default": "1"
+  },
+  {
+   "fieldname": "children",
+   "label": "Children",
+   "fieldtype": "Int",
+   "default": "0"
+  },
+  {
+   "fieldname": "extra_beds",
+   "label": "Extra Beds",
+   "fieldtype": "Int",
+   "default": "0"
+  },
+  {
+   "fieldname": "rate_plan",
+   "label": "Rate Plan",
+   "fieldtype": "Link",
+   "options": "Rate Plan"
+  },
+  {
+   "fieldname": "base_rate",
+   "label": "Base Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "extra_bed_charge",
+   "label": "Extra Bed Charge",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Planned\nAllocated\nChecked In\nChecked Out\nCancelled"
+  }
+ ],
+ "istable": 1,
+ "autoname": "hash",
+ "title_field": "room_type"
+}

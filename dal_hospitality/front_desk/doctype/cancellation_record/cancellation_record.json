@@ -1,0 +1,89 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Cancellation Record",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "CAN-.YYYY.-.#####",
+   "default": "CAN-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "reservation",
+   "label": "Reservation",
+   "fieldtype": "Link",
+   "options": "Reservation",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cancellation_datetime",
+   "label": "Cancellation Datetime",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "reason_code",
+   "label": "Reason Code",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "penalty_amount",
+   "label": "Penalty Amount",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "refundable_amount",
+   "label": "Refundable Amount",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "refund_request",
+   "label": "Refund Request",
+   "fieldtype": "Link",
+   "options": "Refund Request"
+  },
+  {
+   "fieldname": "policy_snapshot",
+   "label": "Policy Snapshot",
+   "fieldtype": "Long Text"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Requested\nApproved\nCancelled\nRefund Initiated\nClosed",
+   "default": "Requested"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "reservation"
+}

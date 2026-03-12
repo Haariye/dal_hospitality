@@ -1,0 +1,94 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Property Setup",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Room Type",
+ "fields": [
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property"
+  },
+  {
+   "fieldname": "room_type_name",
+   "label": "Room Type Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "code",
+   "label": "Code",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "base_capacity_adults",
+   "label": "Base Capacity Adults",
+   "fieldtype": "Int",
+   "default": "1"
+  },
+  {
+   "fieldname": "base_capacity_children",
+   "label": "Base Capacity Children",
+   "fieldtype": "Int",
+   "default": "0"
+  },
+  {
+   "fieldname": "max_occupancy",
+   "label": "Max Occupancy",
+   "fieldtype": "Int",
+   "default": "2"
+  },
+  {
+   "fieldname": "default_rate_plan",
+   "label": "Default Rate Plan",
+   "fieldtype": "Link",
+   "options": "Rate Plan"
+  },
+  {
+   "fieldname": "housekeeping_template",
+   "label": "Housekeeping Template",
+   "fieldtype": "Link",
+   "options": "Room Cleaning Checklist"
+  },
+  {
+   "fieldname": "size_sqm",
+   "label": "Size SQM",
+   "fieldtype": "Float"
+  },
+  {
+   "fieldname": "bed_setup",
+   "label": "Bed Setup",
+   "fieldtype": "Table",
+   "options": "Bed Extra Bed Setup"
+  }
+ ],
+ "istable": 0,
+ "autoname": "field:room_type_name",
+ "title_field": "property"
+}

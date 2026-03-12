@@ -1,0 +1,12 @@
+{
+  "label": "Restaurant Operations",
+  "module": "Front Desk",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Restaurant and Room Service\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Room Service Order Link\", \"link_to\": \"Room Service Order Link\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Guest Folio\", \"link_to\": \"Guest Folio\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"POS Invoice\", \"link_to\": \"POS Invoice\", \"type\": \"DocType\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Posting\", \"links\": [{\"label\": \"Service Request\", \"link_to\": \"Service Request\", \"type\": \"DocType\"}, {\"label\": \"Minibar Consumption\", \"link_to\": \"Minibar Consumption\", \"type\": \"DocType\"}, {\"label\": \"Laundry Ticket\", \"link_to\": \"Laundry Ticket\", \"type\": \"DocType\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Restaurant Operations",
+  "title": "Restaurant Operations",
+  "for_user": "",
+  "parent_page": ""
+}

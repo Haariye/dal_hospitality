@@ -1,0 +1,98 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Revenue Management",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Seasonal Rate",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "SEA-.YYYY.-.#####",
+   "default": "SEA-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rate_plan",
+   "label": "Rate Plan",
+   "fieldtype": "Link",
+   "options": "Rate Plan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "season_name",
+   "label": "Season Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "start_date",
+   "label": "Start Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_date",
+   "label": "End Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "single_rate",
+   "label": "Single Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "double_rate",
+   "label": "Double Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "triple_rate",
+   "label": "Triple Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "child_rate",
+   "label": "Child Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "hourly_rate",
+   "label": "Hourly Rate",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "extra_bed_rate",
+   "label": "Extra Bed Rate",
+   "fieldtype": "Currency"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "rate_plan"
+}

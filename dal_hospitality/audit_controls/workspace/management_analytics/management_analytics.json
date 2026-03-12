@@ -1,0 +1,12 @@
+{
+  "label": "Management / Analytics",
+  "module": "Audit Controls",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Management Analytics\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Occupancy Report\", \"link_to\": \"Occupancy Report\", \"type\": \"Report\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Room Status Board\", \"link_to\": \"Room Status Board\", \"type\": \"Report\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Folio Outstanding Report\", \"link_to\": \"Folio Outstanding Report\", \"type\": \"Report\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Night Audit Summary\", \"link_to\": \"Night Audit Summary\", \"type\": \"Report\"}}]",
+  "doctype": "Workspace",
+  "name": "Management / Analytics",
+  "title": "Management / Analytics",
+  "for_user": "",
+  "parent_page": ""
+}

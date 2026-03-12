@@ -1,0 +1,102 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Revenue Management",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Rate Plan",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "RPL-.YYYY.-.#####",
+   "default": "RPL-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property"
+  },
+  {
+   "fieldname": "room_type",
+   "label": "Room Type",
+   "fieldtype": "Link",
+   "options": "Room Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "plan_name",
+   "label": "Plan Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "meal_plan",
+   "label": "Meal Plan",
+   "fieldtype": "Select",
+   "options": "Room Only\nBed and Breakfast\nHalf Board\nFull Board"
+  },
+  {
+   "fieldname": "refundable_flag",
+   "label": "Refundable",
+   "fieldtype": "Check",
+   "default": "1"
+  },
+  {
+   "fieldname": "cancellation_policy",
+   "label": "Cancellation Policy",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "price_basis",
+   "label": "Price Basis",
+   "fieldtype": "Select",
+   "options": "Per Room\nPer Pax\nHourly\nDay Use",
+   "default": "Per Room"
+  },
+  {
+   "fieldname": "default_price_list",
+   "label": "Default Price List",
+   "fieldtype": "Link",
+   "options": "Price List"
+  },
+  {
+   "fieldname": "active_from",
+   "label": "Active From",
+   "fieldtype": "Date"
+  },
+  {
+   "fieldname": "active_to",
+   "label": "Active To",
+   "fieldtype": "Date"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "property"
+}

@@ -1,0 +1,109 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Shift Handover",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "SHF-.YYYY.-.#####",
+   "default": "SHF-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "reqd": 1
+  },
+  {
+   "fieldname": "department",
+   "label": "Department",
+   "fieldtype": "Link",
+   "options": "Department"
+  },
+  {
+   "fieldname": "outgoing_user",
+   "label": "Outgoing User",
+   "fieldtype": "Link",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "incoming_user",
+   "label": "Incoming User",
+   "fieldtype": "Link",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "opening_float",
+   "label": "Opening Float",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "closing_cash",
+   "label": "Closing Cash",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "exception_notes",
+   "label": "Exception Notes",
+   "fieldtype": "Long Text"
+  },
+  {
+   "fieldname": "pending_arrivals",
+   "label": "Pending Arrivals",
+   "fieldtype": "Int",
+   "default": "0"
+  },
+  {
+   "fieldname": "pending_departures",
+   "label": "Pending Departures",
+   "fieldtype": "Int",
+   "default": "0"
+  },
+  {
+   "fieldname": "unresolved_cases",
+   "label": "Unresolved Cases",
+   "fieldtype": "Long Text"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nSubmitted\nAcknowledged",
+   "default": "Draft"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "property"
+}

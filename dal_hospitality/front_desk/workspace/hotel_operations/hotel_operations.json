@@ -1,0 +1,12 @@
+{
+  "label": "Hotel Operations",
+  "module": "Front Desk",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"DagaarSoft Hospitality\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Reservations\", \"link_to\": \"Reservation\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Guest Stays\", \"link_to\": \"Guest Stay\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Guest Folios\", \"link_to\": \"Guest Folio\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Room Status Board\", \"link_to\": \"Room Status Board\", \"type\": \"Report\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Front Desk\", \"links\": [{\"label\": \"Check-in Records\", \"link_to\": \"Check-in Record\", \"type\": \"DocType\"}, {\"label\": \"Room Moves\", \"link_to\": \"Room Move\", \"type\": \"DocType\"}, {\"label\": \"Service Requests\", \"link_to\": \"Service Request\", \"type\": \"DocType\"}, {\"label\": \"Shift Handovers\", \"link_to\": \"Shift Handover\", \"type\": \"DocType\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Hotel Operations",
+  "title": "Hotel Operations",
+  "for_user": "",
+  "parent_page": ""
+}

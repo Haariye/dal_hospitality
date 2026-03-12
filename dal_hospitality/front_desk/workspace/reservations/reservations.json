@@ -1,0 +1,12 @@
+{
+  "label": "Reservations",
+  "module": "Front Desk",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Reservations\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Reservation\", \"link_to\": \"Reservation\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Reservation Amendments\", \"link_to\": \"Reservation Amendment\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Occupancy Report\", \"link_to\": \"Occupancy Report\", \"type\": \"Report\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Commercial\", \"links\": [{\"label\": \"Rate Plans\", \"link_to\": \"Rate Plan\", \"type\": \"DocType\"}, {\"label\": \"Seasonal Rates\", \"link_to\": \"Seasonal Rate\", \"type\": \"DocType\"}, {\"label\": \"Package Offers\", \"link_to\": \"Package Offer\", \"type\": \"DocType\"}, {\"label\": \"Travel Agent Contracts\", \"link_to\": \"Travel Agent Contract\", \"type\": \"DocType\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Reservations",
+  "title": "Reservations",
+  "for_user": "",
+  "parent_page": ""
+}

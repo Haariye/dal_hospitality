@@ -1,0 +1,145 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Banquets",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Banquet Booking",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "BNQ-.YYYY.-.#####",
+   "default": "BNQ-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer",
+   "label": "Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "event_type",
+   "label": "Event Type",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "hall_resource",
+   "label": "Hall / Resource",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "banquet_hall",
+   "label": "Banquet Hall",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "start_datetime",
+   "label": "Start Datetime",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "end_datetime",
+   "label": "End Datetime",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "pax_expected",
+   "label": "Pax Expected",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "package",
+   "label": "Package",
+   "fieldtype": "Link",
+   "options": "Banquet Package"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Inquiry\nQuoted\nTentative\nConfirmed\nIn Progress\nCompleted\nBilled\nClosed\nCancelled",
+   "default": "Inquiry"
+  },
+  {
+   "fieldname": "deposit_schedule",
+   "label": "Deposit Schedule",
+   "fieldtype": "Long Text"
+  },
+  {
+   "fieldname": "project_ref",
+   "label": "Project Ref",
+   "fieldtype": "Link",
+   "options": "Project"
+  },
+  {
+   "fieldname": "folio",
+   "label": "Folio",
+   "fieldtype": "Link",
+   "options": "Guest Folio"
+  },
+  {
+   "fieldname": "sales_person",
+   "label": "Sales Person",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "final_billing_status",
+   "label": "Final Billing Status",
+   "fieldtype": "Select",
+   "options": "Pending\nPartial\nCompleted",
+   "default": "Pending"
+  },
+  {
+   "fieldname": "total_estimated_amount",
+   "label": "Total Estimated Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "service_items",
+   "label": "Event Service Items",
+   "fieldtype": "Table",
+   "options": "Event Service Item"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "property"
+}

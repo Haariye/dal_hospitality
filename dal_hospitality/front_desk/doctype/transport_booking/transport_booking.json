@@ -1,0 +1,119 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Transport Booking",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "TRN-.YYYY.-.#####",
+   "default": "TRN-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property"
+  },
+  {
+   "fieldname": "reservation",
+   "label": "Reservation",
+   "fieldtype": "Link",
+   "options": "Reservation"
+  },
+  {
+   "fieldname": "guest_stay",
+   "label": "Guest Stay",
+   "fieldtype": "Link",
+   "options": "Guest Stay"
+  },
+  {
+   "fieldname": "folio",
+   "label": "Folio",
+   "fieldtype": "Link",
+   "options": "Guest Folio"
+  },
+  {
+   "fieldname": "trip_type",
+   "label": "Trip Type",
+   "fieldtype": "Select",
+   "options": "Pickup\nDrop\nRound Trip",
+   "reqd": 1
+  },
+  {
+   "fieldname": "route",
+   "label": "Route",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "pickup_time",
+   "label": "Pickup Time",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "driver",
+   "label": "Driver",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "vehicle",
+   "label": "Vehicle",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "pax",
+   "label": "Pax",
+   "fieldtype": "Int",
+   "default": "1"
+  },
+  {
+   "fieldname": "chargeable",
+   "label": "Chargeable",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "charge_amount",
+   "label": "Charge Amount",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Requested\nAssigned\nEn Route\nCompleted\nBilled\nClosed\nCancelled",
+   "default": "Requested"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "reservation"
+}

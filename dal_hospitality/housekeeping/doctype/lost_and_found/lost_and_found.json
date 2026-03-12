@@ -1,0 +1,101 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Housekeeping",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Lost and Found",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "LNF-.YYYY.-.#####",
+   "default": "LNF-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property"
+  },
+  {
+   "fieldname": "room",
+   "label": "Room",
+   "fieldtype": "Link",
+   "options": "Room"
+  },
+  {
+   "fieldname": "guest_stay",
+   "label": "Guest Stay",
+   "fieldtype": "Link",
+   "options": "Guest Stay"
+  },
+  {
+   "fieldname": "item_description",
+   "label": "Item Description",
+   "fieldtype": "Small Text",
+   "reqd": 1
+  },
+  {
+   "fieldname": "found_date",
+   "label": "Found Date",
+   "fieldtype": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "found_by",
+   "label": "Found By",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "storage_location",
+   "label": "Storage Location",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "release_status",
+   "label": "Release Status",
+   "fieldtype": "Select",
+   "options": "Found\nStored\nClaimed\nReleased\nDisposed",
+   "default": "Found"
+  },
+  {
+   "fieldname": "released_to",
+   "label": "Released To",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "release_date",
+   "label": "Release Date",
+   "fieldtype": "Date"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "room"
+}

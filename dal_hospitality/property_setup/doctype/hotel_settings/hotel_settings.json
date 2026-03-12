@@ -1,0 +1,92 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Property Setup",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Hotel Settings",
+ "fields": [
+  {
+   "fieldname": "default_guest_customer_group",
+   "label": "Default Guest Customer Group",
+   "fieldtype": "Link",
+   "options": "Customer Group"
+  },
+  {
+   "fieldname": "default_room_revenue_item",
+   "label": "Default Room Revenue Item",
+   "fieldtype": "Link",
+   "options": "Item"
+  },
+  {
+   "fieldname": "default_deposit_liability_account",
+   "label": "Default Deposit Liability Account",
+   "fieldtype": "Link",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_city_tax_item",
+   "label": "Default City Tax Item",
+   "fieldtype": "Link",
+   "options": "Item"
+  },
+  {
+   "fieldname": "allow_checkin_without_full_deposit",
+   "label": "Allow Checkin Without Full Deposit",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "inspection_required_before_sellable",
+   "label": "Inspection Required Before Sellable",
+   "fieldtype": "Check",
+   "default": "1"
+  },
+  {
+   "fieldname": "room_charge_source_rules",
+   "label": "Room Charge Source Rules",
+   "fieldtype": "Long Text"
+  },
+  {
+   "fieldname": "auto_create_departure_clean",
+   "label": "Auto Create Departure Clean",
+   "fieldtype": "Check",
+   "default": "1"
+  },
+  {
+   "fieldname": "folio_close_rules",
+   "label": "Folio Close Rules",
+   "fieldtype": "Long Text"
+  },
+  {
+   "fieldname": "audit_thresholds",
+   "label": "Audit Thresholds",
+   "fieldtype": "Long Text"
+  }
+ ],
+ "istable": 0,
+ "autoname": "field:name",
+ "title_field": "default_guest_customer_group",
+ "issingle": 1
+}

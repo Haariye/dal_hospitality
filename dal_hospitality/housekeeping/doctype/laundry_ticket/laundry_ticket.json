@@ -1,0 +1,108 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Housekeeping",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Laundry Ticket",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "LND-.YYYY.-.#####",
+   "default": "LND-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property"
+  },
+  {
+   "fieldname": "guest_stay",
+   "label": "Guest Stay",
+   "fieldtype": "Link",
+   "options": "Guest Stay",
+   "reqd": 1
+  },
+  {
+   "fieldname": "room",
+   "label": "Room",
+   "fieldtype": "Link",
+   "options": "Room",
+   "reqd": 1
+  },
+  {
+   "fieldname": "folio",
+   "label": "Folio",
+   "fieldtype": "Link",
+   "options": "Guest Folio"
+  },
+  {
+   "fieldname": "received_datetime",
+   "label": "Received Datetime",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "delivered_datetime",
+   "label": "Delivered Datetime",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "items_table_json",
+   "label": "Items Table JSON",
+   "fieldtype": "Code"
+  },
+  {
+   "fieldname": "express_flag",
+   "label": "Express",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "charge_item",
+   "label": "Charge Item",
+   "fieldtype": "Link",
+   "options": "Item"
+  },
+  {
+   "fieldname": "charge_amount",
+   "label": "Charge Amount",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "posting_status",
+   "label": "Posting Status",
+   "fieldtype": "Select",
+   "options": "Pending\nPosted\nCancelled",
+   "default": "Pending"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "guest_stay"
+}

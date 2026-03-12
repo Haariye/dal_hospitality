@@ -1,0 +1,12 @@
+{
+  "label": "Front Desk",
+  "module": "Front Desk",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Front Desk Operations\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Reservation\", \"link_to\": \"Reservation\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Check-in Record\", \"link_to\": \"Check-in Record\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Guest Stay\", \"link_to\": \"Guest Stay\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Guest Folio\", \"link_to\": \"Guest Folio\", \"type\": \"DocType\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Guest Control\", \"links\": [{\"label\": \"Cancellation Records\", \"link_to\": \"Cancellation Record\", \"type\": \"DocType\"}, {\"label\": \"No Show Records\", \"link_to\": \"No Show Record\", \"type\": \"DocType\"}, {\"label\": \"Late Checkout\", \"link_to\": \"Late Checkout Approval\", \"type\": \"DocType\"}, {\"label\": \"Refund Requests\", \"link_to\": \"Refund Request\", \"type\": \"DocType\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Front Desk",
+  "title": "Front Desk",
+  "for_user": "",
+  "parent_page": ""
+}

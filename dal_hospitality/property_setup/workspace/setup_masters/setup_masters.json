@@ -1,0 +1,12 @@
+{
+  "label": "Setup / Masters",
+  "module": "Property Setup",
+  "public": 1,
+  "is_standard": 1,
+  "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Property and Masters\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Hotel Property\", \"link_to\": \"Hotel Property\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Hotel Settings\", \"link_to\": \"Hotel Settings\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Room Type\", \"link_to\": \"Room Type\", \"type\": \"DocType\"}}, {\"type\": \"shortcut\", \"data\": {\"label\": \"Room\", \"link_to\": \"Room\", \"type\": \"DocType\"}}, {\"type\": \"card\", \"data\": {\"card_name\": \"Structure\", \"links\": [{\"label\": \"Building Floor Wing\", \"link_to\": \"Building Floor Wing\", \"type\": \"DocType\"}, {\"label\": \"Room Feature Amenity\", \"link_to\": \"Room Feature Amenity\", \"type\": \"DocType\"}, {\"label\": \"Occupancy Rule\", \"link_to\": \"Occupancy Rule\", \"type\": \"DocType\"}]}}]",
+  "doctype": "Workspace",
+  "name": "Setup / Masters",
+  "title": "Setup / Masters",
+  "for_user": "",
+  "parent_page": ""
+}

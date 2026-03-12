@@ -1,0 +1,119 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Room Service Order Link",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "RSL-.YYYY.-.#####",
+   "default": "RSL-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pos_invoice",
+   "label": "POS Invoice",
+   "fieldtype": "Link",
+   "options": "POS Invoice",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sales_invoice",
+   "label": "Sales Invoice",
+   "fieldtype": "Link",
+   "options": "Sales Invoice"
+  },
+  {
+   "fieldname": "room",
+   "label": "Room",
+   "fieldtype": "Link",
+   "options": "Room",
+   "reqd": 1
+  },
+  {
+   "fieldname": "guest_stay",
+   "label": "Guest Stay",
+   "fieldtype": "Link",
+   "options": "Guest Stay",
+   "reqd": 1
+  },
+  {
+   "fieldname": "folio",
+   "label": "Folio",
+   "fieldtype": "Link",
+   "options": "Guest Folio",
+   "reqd": 1
+  },
+  {
+   "fieldname": "posting_amount",
+   "label": "Posting Amount",
+   "fieldtype": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "outlet",
+   "label": "Outlet",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "posting_status",
+   "label": "Posting Status",
+   "fieldtype": "Select",
+   "options": "Pending Validation\nPosted to Folio\nDisputed\nVoided",
+   "default": "Pending Validation"
+  },
+  {
+   "fieldname": "delivered_by",
+   "label": "Delivered By",
+   "fieldtype": "Link",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "delivered_time",
+   "label": "Delivered Time",
+   "fieldtype": "Datetime"
+  },
+  {
+   "fieldname": "verification_mode",
+   "label": "Verification Mode",
+   "fieldtype": "Select",
+   "options": "Surname\nPIN\nSignature\nPhone Confirmation"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "pos_invoice"
+}

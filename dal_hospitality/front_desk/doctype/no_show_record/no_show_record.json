@@ -1,0 +1,102 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "No Show Record",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "NOS-.YYYY.-.#####",
+   "default": "NOS-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reservation",
+   "label": "Reservation",
+   "fieldtype": "Link",
+   "options": "Reservation",
+   "reqd": 1
+  },
+  {
+   "fieldname": "no_show_datetime",
+   "label": "No Show Datetime",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "penalty_rule",
+   "label": "Penalty Rule",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "penalty_amount",
+   "label": "Penalty Amount",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "folio_or_invoice_ref",
+   "label": "Folio or Invoice Ref",
+   "fieldtype": "Dynamic Link",
+   "options": "reference_doctype"
+  },
+  {
+   "fieldname": "reference_doctype",
+   "label": "Reference DocType",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "waived_flag",
+   "label": "Waived",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "approver",
+   "label": "Approver",
+   "fieldtype": "Link",
+   "options": "User"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Pending Review\nCharged\nWaived\nClosed",
+   "default": "Pending Review"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "reservation"
+}

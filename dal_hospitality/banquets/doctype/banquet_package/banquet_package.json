@@ -1,0 +1,81 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Banquets",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Banquet Package",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "BPK-.YYYY.-.#####",
+   "default": "BPK-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property"
+  },
+  {
+   "fieldname": "package_name",
+   "label": "Package Name",
+   "fieldtype": "Data",
+   "reqd": 1
+  },
+  {
+   "fieldname": "package_type",
+   "label": "Package Type",
+   "fieldtype": "Data"
+  },
+  {
+   "fieldname": "base_rate",
+   "label": "Base Rate",
+   "fieldtype": "Currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "min_pax",
+   "label": "Min Pax",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "max_pax",
+   "label": "Max Pax",
+   "fieldtype": "Int"
+  },
+  {
+   "fieldname": "included_services_json",
+   "label": "Included Services JSON",
+   "fieldtype": "Code"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "property"
+}

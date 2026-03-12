@@ -1,0 +1,2 @@
+dal_hospitality.patches.v0_0_1.add_hotel_custom_fields
+dal_hospitality.patches.v0_0_1.bootstrap_workspaces

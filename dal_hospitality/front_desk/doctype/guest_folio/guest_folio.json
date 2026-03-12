@@ -1,0 +1,141 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Guest Folio",
+ "fields": [
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "folio_type",
+   "label": "Folio Type",
+   "fieldtype": "Select",
+   "options": "Personal\nCompany\nGroup",
+   "default": "Personal"
+  },
+  {
+   "fieldname": "reservation",
+   "label": "Reservation",
+   "fieldtype": "Link",
+   "options": "Reservation"
+  },
+  {
+   "fieldname": "guest_stay",
+   "label": "Guest Stay",
+   "fieldtype": "Link",
+   "options": "Guest Stay"
+  },
+  {
+   "fieldname": "room",
+   "label": "Current Room",
+   "fieldtype": "Link",
+   "options": "Room",
+   "read_only": 1
+  },
+  {
+   "fieldname": "bill_to_customer",
+   "label": "Bill To Customer",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "currency",
+   "label": "Currency",
+   "fieldtype": "Link",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Open\nPending Settlement\nClosed\nClosed on Credit",
+   "default": "Open"
+  },
+  {
+   "fieldname": "credit_limit",
+   "label": "Credit Limit",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "opening_balance",
+   "label": "Opening Balance",
+   "fieldtype": "Currency",
+   "default": "0"
+  },
+  {
+   "fieldname": "current_balance",
+   "label": "Current Balance",
+   "fieldtype": "Currency",
+   "default": "0"
+  },
+  {
+   "fieldname": "settled_amount",
+   "label": "Settled Amount",
+   "fieldtype": "Currency",
+   "default": "0"
+  },
+  {
+   "fieldname": "linked_sales_invoice",
+   "label": "Linked Sales Invoice",
+   "fieldtype": "Link",
+   "options": "Sales Invoice"
+  },
+  {
+   "fieldname": "close_reason",
+   "label": "Close Reason",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "charge_lines",
+   "label": "Charge Lines",
+   "fieldtype": "Table",
+   "options": "Folio Charge Line"
+  },
+  {
+   "fieldname": "payment_lines",
+   "label": "Payment Lines",
+   "fieldtype": "Table",
+   "options": "Folio Payment Line"
+  }
+ ],
+ "istable": 0,
+ "autoname": "format:FOL-{property}-.YYYY.-.#####",
+ "title_field": "property"
+}

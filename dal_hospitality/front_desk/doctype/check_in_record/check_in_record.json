@@ -1,0 +1,96 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Check-in Record",
+ "fields": [
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reservation",
+   "label": "Reservation",
+   "fieldtype": "Link",
+   "options": "Reservation",
+   "reqd": 1
+  },
+  {
+   "fieldname": "guest_stay",
+   "label": "Guest Stay",
+   "fieldtype": "Link",
+   "options": "Guest Stay"
+  },
+  {
+   "fieldname": "checkin_datetime",
+   "label": "Check In Datetime",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "front_desk_user",
+   "label": "Front Desk User",
+   "fieldtype": "Link",
+   "options": "User"
+  },
+  {
+   "fieldname": "key_card_count",
+   "label": "Key Card Count",
+   "fieldtype": "Int",
+   "default": "1"
+  },
+  {
+   "fieldname": "payment_status",
+   "label": "Payment Status",
+   "fieldtype": "Select",
+   "options": "Pending\nPartial\nSecured\nCredit Approved"
+  },
+  {
+   "fieldname": "id_verified",
+   "label": "ID Verified",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "registration_card_signed",
+   "label": "Registration Card Signed",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nReady\nChecked In\nRejected",
+   "default": "Draft"
+  }
+ ],
+ "istable": 0,
+ "autoname": "format:CHKIN-.YYYY.-.#####",
+ "title_field": "reservation"
+}

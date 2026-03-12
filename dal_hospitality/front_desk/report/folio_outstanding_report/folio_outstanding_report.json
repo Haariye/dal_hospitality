@@ -1,0 +1,10 @@
+{
+ "report_name": "Folio Outstanding Report",
+ "ref_doctype": "Guest Folio",
+ "report_type": "Script Report",
+ "module": "Front Desk",
+ "is_standard": "Yes",
+ "doctype": "Report",
+ "name": "Folio Outstanding Report",
+ "prepared_report": 0
+}

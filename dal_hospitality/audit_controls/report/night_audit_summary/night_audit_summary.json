@@ -1,0 +1,10 @@
+{
+ "report_name": "Night Audit Summary",
+ "ref_doctype": "Night Audit Run",
+ "report_type": "Script Report",
+ "module": "Audit Controls",
+ "is_standard": "Yes",
+ "doctype": "Report",
+ "name": "Night Audit Summary",
+ "prepared_report": 0
+}

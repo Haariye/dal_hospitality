@@ -1,0 +1,115 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Guest Stay",
+ "fields": [
+  {
+   "fieldname": "property",
+   "label": "Property",
+   "fieldtype": "Link",
+   "options": "Hotel Property",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "label": "Company",
+   "fieldtype": "Link",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reservation",
+   "label": "Reservation",
+   "fieldtype": "Link",
+   "options": "Reservation"
+  },
+  {
+   "fieldname": "primary_guest",
+   "label": "Primary Guest",
+   "fieldtype": "Link",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fieldname": "arrival_datetime",
+   "label": "Arrival Datetime",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "departure_datetime",
+   "label": "Departure Datetime",
+   "fieldtype": "Datetime",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Reserved\nIn House\nDue Out\nChecked Out\nClosed",
+   "default": "Reserved"
+  },
+  {
+   "fieldname": "current_room",
+   "label": "Current Room",
+   "fieldtype": "Link",
+   "options": "Room",
+   "reqd": 1
+  },
+  {
+   "fieldname": "folio",
+   "label": "Folio",
+   "fieldtype": "Link",
+   "options": "Guest Folio"
+  },
+  {
+   "fieldname": "corporate_guarantee",
+   "label": "Corporate Guarantee",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "do_not_move_flag",
+   "label": "Do Not Move",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "vip_flag",
+   "label": "VIP",
+   "fieldtype": "Check"
+  },
+  {
+   "fieldname": "companions",
+   "label": "Companions",
+   "fieldtype": "Table",
+   "options": "Guest Companion"
+  }
+ ],
+ "istable": 0,
+ "autoname": "format:GSTAY-{property}-.YYYY.-.#####",
+ "title_field": "property"
+}

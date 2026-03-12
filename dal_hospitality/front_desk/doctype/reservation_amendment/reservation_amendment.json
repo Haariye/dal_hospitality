@@ -1,0 +1,90 @@
+{
+ "engine": "InnoDB",
+ "is_submittable": 0,
+ "quick_entry": 0,
+ "track_changes": 1,
+ "track_seen": 1,
+ "module": "Front Desk",
+ "custom": 0,
+ "editable_grid": 1,
+ "allow_import": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1,
+   "submit": 1,
+   "cancel": 1,
+   "amend": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1
+  }
+ ],
+ "doctype": "DocType",
+ "name": "Reservation Amendment",
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "label": "Series",
+   "fieldtype": "Select",
+   "options": "AMD-.YYYY.-.#####",
+   "default": "AMD-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "reservation",
+   "label": "Reservation",
+   "fieldtype": "Link",
+   "options": "Reservation",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amendment_type",
+   "label": "Amendment Type",
+   "fieldtype": "Select",
+   "options": "Date Change\nRoom Change\nOccupancy Change\nPackage Change\nBilling Change",
+   "reqd": 1
+  },
+  {
+   "fieldname": "before_snapshot",
+   "label": "Before Snapshot",
+   "fieldtype": "Code"
+  },
+  {
+   "fieldname": "after_snapshot",
+   "label": "After Snapshot",
+   "fieldtype": "Code"
+  },
+  {
+   "fieldname": "reason",
+   "label": "Reason",
+   "fieldtype": "Small Text"
+  },
+  {
+   "fieldname": "charge_impact",
+   "label": "Charge Impact",
+   "fieldtype": "Currency"
+  },
+  {
+   "fieldname": "approved_by",
+   "label": "Approved By",
+   "fieldtype": "Link",
+   "options": "User"
+  },
+  {
+   "fieldname": "status",
+   "label": "Status",
+   "fieldtype": "Select",
+   "options": "Draft\nPending Approval\nApproved\nRejected\nApplied",
+   "default": "Draft"
+  }
+ ],
+ "istable": 0,
+ "autoname": "naming_series:",
+ "title_field": "reservation"
+}

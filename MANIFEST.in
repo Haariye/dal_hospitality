@@ -1,0 +1,1 @@
+recursive-include dal_hospitality *.json *.md *.py *.js *.css *.html *.txt
